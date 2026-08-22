@@ -51,11 +51,7 @@
       color: var(--blanc);
       text-decoration: none;
     }
-    .nav-liens {
-      display: flex;
-      gap: 2.5rem;
-      list-style: none;
-    }
+    .nav-liens { display: flex; gap: 2.5rem; list-style: none; }
     .nav-liens a {
       color: var(--gris);
       text-decoration: none;
@@ -67,322 +63,171 @@
     .nav-liens a:hover { color: var(--cuivre); }
 
     /* ─── SÉLECTEUR DE LANGUE ─── */
-    .lang-switcher {
-      display: flex;
-      gap: 0.4rem;
-      align-items: center;
-      margin-left: 2rem;
-    }
+    .lang-switcher { display: flex; gap: 0.4rem; align-items: center; margin-left: 2rem; }
     .lang-btn {
-      background: none;
-      border: none;
-      color: var(--gris);
-      font-size: 0.68rem;
-      letter-spacing: 0.15em;
-      cursor: pointer;
-      padding: 0.2rem 0.4rem;
-      transition: color 0.3s;
-      font-family: var(--font-titre);
-      text-transform: uppercase;
+      background: none; border: none;
+      color: var(--gris); font-size: 0.68rem;
+      letter-spacing: 0.15em; cursor: pointer;
+      padding: 0.2rem 0.4rem; transition: color 0.3s;
+      font-family: var(--font-titre); text-transform: uppercase;
     }
     .lang-btn:hover { color: var(--blanc); }
     .lang-btn.actif { color: var(--cuivre); }
     .lang-separateur { color: #333; font-size: 0.6rem; }
 
     /* ─── HERO ─── */
-    #hero {
-      position: relative;
-      width: 100vw;
-      height: 100vh;
-      overflow: hidden;
-    }
+    #hero { position: relative; width: 100vw; height: 100vh; overflow: hidden; }
     .slide {
-      position: absolute;
-      inset: 0;
-      background-size: cover;
-      background-position: center;
-      opacity: 0;
-      transition: opacity 1.2s ease-in-out;
+      position: absolute; inset: 0;
+      background-size: cover; background-position: center;
+      opacity: 0; transition: opacity 1.2s ease-in-out;
     }
     .slide.active { opacity: 1; }
-    .slide-overlay {
-      position: absolute;
-      inset: 0;
-      background: var(--overlay);
-    }
+    .slide-overlay { position: absolute; inset: 0; background: var(--overlay); }
     .hero-contenu {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-start;
-      padding: 0 3rem;
-      z-index: 2;
+      position: absolute; inset: 0;
+      display: flex; flex-direction: column;
+      justify-content: center; align-items: flex-start;
+      padding: 0 3rem; z-index: 2;
     }
     .hero-eyebrow {
-      font-size: 0.72rem;
-      letter-spacing: 0.3em;
-      text-transform: uppercase;
-      color: var(--cuivre);
-      margin-bottom: 1rem;
+      font-size: 0.72rem; letter-spacing: 0.3em;
+      text-transform: uppercase; color: var(--cuivre); margin-bottom: 1rem;
     }
     .hero-titre {
       font-family: var(--font-titre);
       font-size: clamp(3.5rem, 8vw, 7rem);
-      font-weight: 300;
-      line-height: 1.05;
-      letter-spacing: -0.01em;
-      margin-bottom: 1.5rem;
+      font-weight: 300; line-height: 1.05;
+      letter-spacing: -0.01em; margin-bottom: 1.5rem;
     }
     .hero-titre .lettre {
-      display: inline-block;
-      opacity: 0;
+      display: inline-block; opacity: 0;
       transform: translateY(20px);
       transition: opacity 0.5s ease, transform 0.5s ease;
     }
-    .hero-titre .lettre.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .hero-titre .lettre.visible { opacity: 1; transform: translateY(0); }
     .hero-sous-titre {
-      font-style: italic;
-      font-size: 1.1rem;
-      color: var(--gris);
-      letter-spacing: 0.05em;
+      font-style: italic; font-size: 1.1rem;
+      color: var(--gris); letter-spacing: 0.05em;
     }
     .slide-indicateurs {
-      position: absolute;
-      bottom: 2rem;
-      left: 50%;
+      position: absolute; bottom: 2rem; left: 50%;
       transform: translateX(-50%);
-      display: flex;
-      gap: 0.8rem;
-      z-index: 3;
+      display: flex; gap: 0.8rem; z-index: 3;
     }
     .point {
-      width: 8px; height: 8px;
-      border-radius: 50%;
+      width: 8px; height: 8px; border-radius: 50%;
       background: transparent;
       border: 1.5px solid rgba(240, 237, 232, 0.5);
-      cursor: pointer;
-      padding: 0;
+      cursor: pointer; padding: 0;
       transition: background 0.4s ease, border-color 0.4s ease, transform 0.4s ease;
     }
     .point:hover { border-color: var(--cuivre); transform: scale(1.2); }
-    .point.actif {
-      background: var(--cuivre);
-      border-color: var(--cuivre);
-      transform: scale(1.3);
-    }
+    .point.actif { background: var(--cuivre); border-color: var(--cuivre); transform: scale(1.3); }
 
     /* ─── GALERIE ─── */
     #galerie { padding: 6rem 3rem; }
     .section-titre {
       font-family: var(--font-titre);
       font-size: clamp(2rem, 4vw, 3.2rem);
-      font-weight: 300;
-      letter-spacing: 0.02em;
-      margin-bottom: 0.5rem;
+      font-weight: 300; letter-spacing: 0.02em; margin-bottom: 0.5rem;
     }
-    .section-trait {
-      width: 3rem;
-      height: 1px;
-      background: var(--cuivre);
-      margin-bottom: 3rem;
-    }
-    .grille-photo {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0.75rem;
-    }
+    .section-trait { width: 3rem; height: 1px; background: var(--cuivre); margin-bottom: 3rem; }
+    .grille-photo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
     .grille-photo .large { grid-column: span 2; }
     .photo-item {
-      position: relative;
-      overflow: hidden;
-      aspect-ratio: 4 / 3;
-      background: #1a1a1a;
-      cursor: pointer;
+      position: relative; overflow: hidden;
+      aspect-ratio: 4 / 3; background: #1a1a1a; cursor: pointer;
     }
     .photo-item img {
-      width: 100%; height: 100%;
-      object-fit: cover;
-      display: block;
+      width: 100%; height: 100%; object-fit: cover; display: block;
       transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     }
     .photo-item:hover img { transform: scale(1.04); }
     .photo-legende {
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
+      position: absolute; bottom: 0; left: 0; right: 0;
       padding: 1rem 1.2rem;
       background: linear-gradient(transparent, rgba(10,10,10,0.85));
-      opacity: 0;
-      transition: opacity 0.35s ease;
-      font-size: 0.78rem;
-      letter-spacing: 0.08em;
-      color: var(--blanc);
+      opacity: 0; transition: opacity 0.35s ease;
+      font-size: 0.78rem; letter-spacing: 0.08em; color: var(--blanc);
     }
     .photo-item:hover .photo-legende { opacity: 1; }
 
     /* ─── VIDÉOS ─── */
-    #videos {
-      padding: 6rem 3rem;
-      background: #0f0f0f;
-    }
-
-    /* Grille vidéo : 1 colonne par défaut, 2 si plusieurs vidéos */
+    #videos { padding: 6rem 3rem; background: #0f0f0f; }
     .grille-video {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);  /* ← était 1fr */
-  gap: 3rem;
-  max-width: 1200px;                       /* ← était 900px */
-}
-
-
-    .carte-video-wrapper {
-      display: flex;
-      flex-direction: column;
-      gap: 1.2rem;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3rem;
+      max-width: 1200px;
     }
-
-    /* Conteneur responsive 16:9 */
-    .video-embed {
-      position: relative;
-      padding-top: 56.25%;
-      background: #111;
-    }
+    .carte-video-wrapper { display: flex; flex-direction: column; gap: 1.2rem; }
+    .video-embed { position: relative; padding-top: 56.25%; background: #111; }
     .video-embed iframe {
-      position: absolute;
-      top: 0; left: 0;
-      width: 100%; height: 100%;
-      border: none;
+      position: absolute; top: 0; left: 0;
+      width: 100%; height: 100%; border: none;
     }
-
-    .video-meta {
-      padding: 0.2rem 0;
-    }
+    .video-meta { padding: 0.2rem 0; }
     .video-categorie {
-      font-size: 0.68rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--cuivre);
-      margin-bottom: 0.3rem;
+      font-size: 0.68rem; letter-spacing: 0.2em;
+      text-transform: uppercase; color: var(--cuivre); margin-bottom: 0.3rem;
     }
     .video-titre {
-      font-family: var(--font-titre);
-      font-size: 1.2rem;
-      font-weight: 300;
-      margin-bottom: 0.3rem;
+      font-family: var(--font-titre); font-size: 1.2rem;
+      font-weight: 300; margin-bottom: 0.3rem;
     }
-    .video-description {
-      font-size: 0.82rem;
-      color: var(--gris);
-      line-height: 1.6;
-    }
+    .video-description { font-size: 0.82rem; color: var(--gris); line-height: 1.6; }
 
     /* ─── À PROPOS ─── */
     #a-propos {
       padding: 6rem 3rem;
-      display: grid;
-      grid-template-columns: 1fr 1.8fr;
-      gap: 4rem;
-      align-items: start;
-      max-width: 1100px;
-      margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1.8fr;
+      gap: 4rem; align-items: start;
+      max-width: 1100px; margin: 0 auto;
     }
-    .apropos-photo {
-      width: 100%;
-      aspect-ratio: 3 / 4;
-      object-fit: cover;
-      filter: grayscale(30%);
-    }
+    .apropos-photo { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; filter: grayscale(30%); }
     .apropos-nom {
       font-family: var(--font-titre);
       font-size: clamp(1.8rem, 3vw, 2.6rem);
-      font-weight: 300;
-      letter-spacing: -0.01em;
-      margin-bottom: 1rem;
+      font-weight: 300; letter-spacing: -0.01em; margin-bottom: 1rem;
     }
-    .apropos-texte p {
-      color: var(--gris);
-      margin-bottom: 1.4rem;
-      font-size: 0.95rem;
-    }
+    .apropos-texte p { color: var(--gris); margin-bottom: 1.4rem; font-size: 0.95rem; }
     .apropos-texte strong { color: var(--blanc); font-weight: 400; }
 
     /* ─── CONTACT ─── */
-    #contact {
-      padding: 5rem 3rem 4rem;
-      text-align: center;
-      border-top: 1px solid #222;
-    }
+    #contact { padding: 5rem 3rem 4rem; text-align: center; border-top: 1px solid #222; }
     .contact-email {
       font-family: var(--font-titre);
       font-size: clamp(1.8rem, 4vw, 3rem);
-      font-style: italic;
-      color: var(--blanc);
-      text-decoration: none;
-      letter-spacing: 0.03em;
-      transition: color 0.3s;
+      font-style: italic; color: var(--blanc);
+      text-decoration: none; letter-spacing: 0.03em; transition: color 0.3s;
     }
     .contact-email:hover { color: var(--cuivre); }
-    .contact-reseaux {
-      display: flex;
-      justify-content: center;
-      gap: 2rem;
-      margin-top: 2rem;
-    }
+    .contact-reseaux { display: flex; justify-content: center; gap: 2rem; margin-top: 2rem; }
     .contact-reseaux a {
-      color: var(--gris);
-      text-decoration: none;
-      font-size: 0.75rem;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      transition: color 0.3s;
+      color: var(--gris); text-decoration: none;
+      font-size: 0.75rem; letter-spacing: 0.15em;
+      text-transform: uppercase; transition: color 0.3s;
     }
     .contact-reseaux a:hover { color: var(--cuivre); }
-
-    footer {
-      text-align: center;
-      padding: 2rem;
-      font-size: 0.72rem;
-      color: #444;
-      letter-spacing: 0.1em;
-    }
+    footer { text-align: center; padding: 2rem; font-size: 0.72rem; color: #444; letter-spacing: 0.1em; }
 
     /* ─── RESPONSIVE ─── */
     @media (max-width: 768px) {
-      nav {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 1rem 1.2rem;
-        gap: 0.6rem;
-      }
+      nav { flex-direction: column; align-items: flex-start; padding: 1rem 1.2rem; gap: 0.6rem; }
       .nav-liens { gap: 1rem; flex-wrap: wrap; }
       .nav-liens a { font-size: 0.65rem; letter-spacing: 0.1em; }
       .lang-switcher { margin-left: 0; }
       .hero-contenu { padding: 0 1.5rem; }
       .hero-titre { font-size: clamp(1.8rem, 8vw, 2.8rem); }
       .hero-sous-titre { font-size: 0.85rem; }
-      .slide-indicateurs {
-        max-width: 90%;
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-      .apropos-photo {
-        max-height: 40vh;
-        width: auto;
-        margin: 0 auto;
-        display: block;
-      }
+      .slide-indicateurs { max-width: 90%; flex-wrap: wrap; justify-content: center; }
+      .apropos-photo { max-height: 40vh; width: auto; margin: 0 auto; display: block; }
       #galerie, #videos, #contact { padding: 4rem 1.5rem; }
       .grille-photo { grid-template-columns: repeat(2, 1fr); }
       .grille-photo .large { grid-column: span 2; }
-      #a-propos {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-        padding: 4rem 1.5rem;
-      }
+      .grille-video { grid-template-columns: 1fr; }
+      #a-propos { grid-template-columns: 1fr; gap: 2rem; padding: 4rem 1.5rem; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -426,7 +271,6 @@
     <div class="slide" style="background-image: url('PhotosAccueil/IMG_0332.JPG')"><div class="slide-overlay"></div></div>
     <div class="slide" style="background-image: url('PhotosAccueil/IMG_0356.JPG')"><div class="slide-overlay"></div></div>
     <div class="slide" style="background-image: url('PhotosAccueil/DSC7767_1.jpg')"><div class="slide-overlay"></div></div>
-
     <div class="hero-contenu">
       <p class="hero-eyebrow" data-i18n="metier">Réalisateur</p>
       <h1 class="hero-titre" id="heroNom">Timothée Lieby Danion</h1>
@@ -501,28 +345,24 @@
 
     <div class="grille-video">
 
-      <!-- ─── VIDÉO 1 ───
-           Pour ajouter d'autres vidéos : copie ce bloc .carte-video-wrapper
-           et remplace l'URL Vimeo et les textes. -->
-      </iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+      <!-- VIDÉO 1 — Madame Oscar (en premier) -->
       <div class="carte-video-wrapper">
         <div class="video-embed">
-          <div style="padding:56.25% 0 0 0;position:relative;">
-        <iframe src="https://player.vimeo.com/video/1220306238?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" 
-          frameborder="0" 
-          allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
-          referrerpolicy="strict-origin-when-cross-origin" 
-          style="position:absolute;top:0;left:0;width:100%;height:100%;" 
-          title="Madame Oscar - Gite Le Rocher - 07/08/2026">
-            </iframe>
+          <iframe
+            src="https://player.vimeo.com/video/1220306238?badge=0&autopause=0&player_id=0&app_id=58479"
+            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            title="Madame Oscar - Gite Le Rocher - La Grave">
+          </iframe>
         </div>
         <div class="video-meta">
-          <p class="video-categorie" data-i18n="film1_categorie">Documentaire</p>
-          <h3 class="video-titre" data-i18n="film1_titre">Madame OSCAR, Gite Le Rocher - La Grave</h3>
+          <p class="video-categorie" data-i18n="film1_categorie">Clip</p>
+          <h3 class="video-titre" data-i18n="film1_titre">Madame Oscar — Gîte Le Rocher, La Grave</h3>
           <p class="video-description" data-i18n="film1_description">Une soirée concert en altitude sous les glaciers.</p>
         </div>
       </div>
-        </iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+
+      <!-- VIDÉO 2 — 50 ans comité des fêtes -->
       <div class="carte-video-wrapper">
         <div class="video-embed">
           <iframe
@@ -533,12 +373,14 @@
           </iframe>
         </div>
         <div class="video-meta">
-          <p class="video-categorie" data-i18n="film1_categorie">Documentaire</p>
-          <h3 class="video-titre" data-i18n="film1_titre">50 ans du comité des fêtes de Salinelles</h3>
-          <p class="video-description" data-i18n="film1_description">Une journée à l'Ancienne — Salinelles, 2026.</p>
+          <p class="video-categorie" data-i18n="film2_categorie">Documentaire</p>
+          <h3 class="video-titre" data-i18n="film2_titre">50 ans du comité des fêtes de Salinelles</h3>
+          <p class="video-description" data-i18n="film2_description">Une journée à l'Ancienne — Salinelles, 2026.</p>
         </div>
       </div>
-            <div class="carte-video-wrapper">
+
+      <!-- VIDÉO 3 — Salinelles en fête -->
+      <div class="carte-video-wrapper">
         <div class="video-embed">
           <iframe
             src="https://player.vimeo.com/video/1214951033?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&muted=1&loop=1"
@@ -548,12 +390,11 @@
           </iframe>
         </div>
         <div class="video-meta">
-          <p class="video-categorie" data-i18n="film2_categorie">Documentaire</p>
-          <h3 class="video-titre" data-i18n="film2_titre">Salinelles en fête</h3>
-          <p class="video-description" data-i18n="film2_description">Clip de l'événement — Salinelles, 2026.</p>
+          <p class="video-categorie" data-i18n="film3_categorie">Documentaire</p>
+          <h3 class="video-titre" data-i18n="film3_titre">Salinelles en fête</h3>
+          <p class="video-description" data-i18n="film3_description">Clip de l'événement — Salinelles, 2026.</p>
         </div>
       </div>
-
 
     </div>
   </section>
@@ -600,12 +441,9 @@
     &copy; 2026 Timothée Lieby Danion — Tous droits réservés
   </footer>
 
-
-  <!-- API Vimeo (nécessaire pour le player embed) -->
   <script src="https://player.vimeo.com/api/player.js"></script>
 
   <script>
-    /* ─── TRADUCTIONS ─── */
     const traductions = {
       fr: {
         metier:           "Réalisateur",
@@ -621,13 +459,15 @@
         legende_3:        "Octobre 2024 — USGS — Opéra Comédie",
         legende_4:        "Janvier 2026 — ITC — Stead à la ferme",
         legende_5:        "Septembre 2025 — ITC — Dom Delguste",
-        film1_categorie:  "Documentaire",
-        film1_titre:      "50 ans du comité des fêtes de Salinelles",
-        film1_description:"Une journée à l'Ancienne — Salinelles, 2026.",
+        film1_categorie:  "Clip",
+        film1_titre:      "Madame Oscar — Gîte Le Rocher, La Grave",
+        film1_description:"Une soirée concert en altitude sous les glaciers.",
         film2_categorie:  "Documentaire",
-film2_titre:      "Salinelles en fête",
-film2_description:"Salinelles, 2026.",
-
+        film2_titre:      "50 ans du comité des fêtes de Salinelles",
+        film2_description:"Une journée à l'Ancienne — Salinelles, 2026.",
+        film3_categorie:  "Documentaire",
+        film3_titre:      "Salinelles en fête",
+        film3_description:"Clip de l'événement — Salinelles, 2026.",
         contact_cta:      "Travaillons ensemble",
         bio_1: `Photographe et Assistant Réalisateur basé à <strong>Sommières</strong> dans le Gard, je travaille depuis 2015
           sur les plateaux de tournage en fiction télé. En m'appuyant sur une <strong>formation technique</strong> solide,
@@ -657,13 +497,15 @@ film2_description:"Salinelles, 2026.",
         legende_3:        "October 2024 — USGS — Opéra Comédie",
         legende_4:        "January 2026 — ITC — Steadicam on location",
         legende_5:        "September 2025 — ITC — Dom Delguste",
-        film1_categorie:  "Documentary",
-        film1_titre:      "50 years of the Salinelles village committee",
-        film1_description:"A day in the old way — Salinelles, 2026.",
+        film1_categorie:  "Music clip",
+        film1_titre:      "Madame Oscar — Gîte Le Rocher, La Grave",
+        film1_description:"An evening concert at altitude beneath the glaciers.",
         film2_categorie:  "Documentary",
-film2_titre:      "Salinelles en fête",
-film2_description:"Event film — Salinelles, 2026.",
-
+        film2_titre:      "50 years of the Salinelles village committee",
+        film2_description:"A day in the old way — Salinelles, 2026.",
+        film3_categorie:  "Documentary",
+        film3_titre:      "Salinelles en fête",
+        film3_description:"Event film — Salinelles, 2026.",
         contact_cta:      "Let's work together",
         bio_1: `Photographer and Assistant Director based in <strong>Sommières</strong>, South of France, I have been working
           since 2015 on television fiction sets. Drawing on a solid <strong>technical background</strong>, a rich
@@ -693,13 +535,15 @@ film2_description:"Event film — Salinelles, 2026.",
         legende_3:        "Octubre 2024 — USGS — Opéra Comédie",
         legende_4:        "Enero 2026 — ITC — Steadicam en exteriores",
         legende_5:        "Septiembre 2025 — ITC — Dom Delguste",
-        film1_categorie:  "Documental",
-        film1_titre:      "50 años del comité de fiestas de Salinelles",
-        film1_description:"Un día a la antigua usanza — Salinelles, 2026.",
+        film1_categorie:  "Videoclip",
+        film1_titre:      "Madame Oscar — Gîte Le Rocher, La Grave",
+        film1_description:"Una velada de concierto en altura bajo los glaciares.",
         film2_categorie:  "Documental",
-film2_titre:      "Salinelles en fête",
-film2_description:"Vídeo del evento — Salinelles, 2026.",
-
+        film2_titre:      "50 años del comité de fiestas de Salinelles",
+        film2_description:"Un día a la antigua usanza — Salinelles, 2026.",
+        film3_categorie:  "Documental",
+        film3_titre:      "Salinelles en fête",
+        film3_description:"Vídeo del evento — Salinelles, 2026.",
         contact_cta:      "Trabajemos juntos",
         bio_1: `Fotógrafo y Ayudante de Dirección basado en <strong>Sommières</strong>, sur de Francia, trabajo desde 2015
           en platós de ficción televisiva. Apoyándome en una sólida <strong>formación técnica</strong>, una rica
@@ -791,9 +635,7 @@ film2_description:"Vídeo del evento — Salinelles, 2026.",
         points[indexActuel].classList.add('actif');
       }
 
-      function suivante() {
-        allerA((indexActuel + 1) % slides.length);
-      }
+      function suivante() { allerA((indexActuel + 1) % slides.length); }
 
       timer = setInterval(suivante, INTERVALLE);
     })();
